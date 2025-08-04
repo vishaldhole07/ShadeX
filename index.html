@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShadeX - Find Your Perfect Shade</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-primary': '#1a1a1a',
+                        'brand-secondary': '#f3f4f6',
+                        'brand-accent': '#fbbf24',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Basic styling for smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Style for the mobile menu transition */
+        #mobile-menu {
+            transition: transform 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-white text-brand-primary font-sans">
+<body>
+
+    <h1 style="font-family: 'Georgia', serif; color: #333333;">ShadeX</h1>
+    
+    <p style="font-style: italic; font-size: 1.2em; color: #555555;">
+        Keep rocking when your sunglasses are talking
+    </p>
+
+</body>
+</html>
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-200">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#" style="border: 2px solid #fbbf24; display: inline-block; border-radius: 8px; padding: 2px;">
+                        <img class="h-12 w-auto" src= "C:\Users\dhole\OneDrive\Documents\sunglasses\logogo.jpg" alt="ShadeX Logo">
+                
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex md:items-center md:space-x-8">
+                    <a href="#" class="text-gray-600 hover:text-brand-primary transition-colors duration-300">Home</a>
+                    <a href="#featured" class="text-gray-600 hover:text-brand-primary transition-colors duration-300">Shop</a>
+                    <a href="#collections" class="text-gray-600 hover:text-brand-primary transition-colors duration-300">Collections</a>
+                    <a href="#about" class="text-gray-600 hover:text-brand-primary transition-colors duration-300">About</a>
+                </nav>
+
+                <!-- Icons & Mobile Menu Button -->
+                <div class="flex items-center space-x-4">
+                    <button class="text-gray-600 hover:text-brand-primary transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    </button>
+                    <button class="text-gray-600 hover:text-brand-primary transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.16"/></svg>
+                    </button>
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden">
+                        <button id="mobile-menu-button" class="text-gray-600 hover:text-brand-primary focus:outline-none">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden fixed top-0 left-0 w-full h-full bg-white transform -translate-x-full">
+             <div class="flex justify-end p-4">
+                <button id="close-mobile-menu" class="text-gray-600 hover:text-brand-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+            <nav class="flex flex-col items-center justify-center h-full space-y-8 text-xl">
+                <a href="#" class="text-gray-800 hover:text-brand-accent">Home</a>
+                <a href="#featured" class="text-gray-800 hover:text-brand-accent">Shop</a>
+                <a href="#collections" class="text-gray-800 hover:text-brand-accent">Collections</a>
+                <a href="#about" class="text-gray-800 hover:text-brand-accent">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-[80vh] min-h-[400px] bg-cover bg-center text-white" style="background-image: url('https://images.unsplash.com/photo-1577803645773-f14400a0e436?q=80&w=2938&auto=format&fit=crop');">
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="relative container mx-auto px-4 sm:px-6 lg:px-8 h-full flex flex-col justify-center items-start">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4 max-w-2xl">Find Your Perfect Shade</h1>
+                <p class="text-lg md:text-xl mb-8 max-w-xl">Explore our latest collection of premium sunglasses, crafted for every style and occasion.</p>
+                <a href="#featured" class="bg-brand-accent text-brand-primary font-bold py-3 px-8 rounded-lg hover:bg-amber-400 transition-all duration-300 transform hover:scale-105">
+                    Shop Now
+                </a>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section id="featured" class="py-16 sm:py-24">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-12">Featured Styles</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Product Card 1 -->
+                    <div class="group bg-brand-secondary rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                        <div class="relative">
+                            <my\img src = "shadeX.1.jpg" alt="Aviator Sunglasses" class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-344 flex items-center justify-center">
+                                <button class="bg-white text-brand-primary py-2 px-6 rounded-lg font-semibold">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="font-semibold text-lg">Aviator Classic</h3>
+                            <p class="text-gray-600">$120.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 2 -->
+                    <div class="group bg-brand-secondary rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                         <div class="relative">
+                            <img src="https://placehold.co/400x400/e2e8f0/334155?text=ShadeX+2" alt="Retro Sunglasses" class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white text-brand-primary py-2 px-6 rounded-lg font-semibold">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="font-semibold text-lg">Retro Vibe</h3>
+                            <p class="text-gray-600">$95.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 3 -->
+                    <div class="group bg-brand-secondary rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                         <div class="relative">
+                            <img src="https://placehold.co/400x400/e2e8f0/334155?text=ShadeX+3" alt="Wayfarer Sunglasses" class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white text-brand-primary py-2 px-6 rounded-lg font-semibold">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="font-semibold text-lg">Urban Wayfarer</h3>
+                            <p class="text-gray-600">$110.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 4 -->
+                    <div class="group bg-brand-secondary rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                         <div class="relative">
+                            <img src="https://placehold.co/400x400/e2e8f0/334155?text=ShadeX+4" alt="Round Sunglasses" class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white text-brand-primary py-2 px-6 rounded-lg font-semibold">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="font-semibold text-lg">Circular Logic</h3>
+                            <p class="text-gray-600">$135.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collections Section -->
+        <section id="collections" class="py-16 sm:py-24 bg-brand-secondary">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-12">Our Collections</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Collection 1: Men -->
+                    <div class="relative rounded-lg overflow-hidden group h-80">
+                        <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?q=80&w=2787&auto=format&fit=crop" alt="Men's Collection" class="w-full h-full object-cover object-center transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black/40"></div>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center text-white p-4">
+                            <h3 class="text-3xl font-bold mb-2">Men's</h3>
+                            <a href="#" class="mt-2 font-semibold border-b-2 border-brand-accent hover:text-brand-accent transition-colors">Explore Collection</a>
+                        </div>
+                    </div>
+                    <!-- Collection 2: Women -->
+                    <div class="relative rounded-lg overflow-hidden group h-80">
+                        <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?q=80&w=2787&auto=format&fit=crop" alt="Women's Collection" class="w-full h-full object-cover object-center transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black/40"></div>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center text-white p-4">
+                            <h3 class="text-3xl font-bold mb-2">Women's</h3>
+                            <a href="#" class="mt-2 font-semibold border-b-2 border-brand-accent hover:text-brand-accent transition-colors">Explore Collection</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-16 sm:py-24">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 md:order-1">
+                        <h2 class="text-3xl font-bold mb-4">Designed for Visionaries</h2>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            At ShadeX, we believe sunglasses are more than just sun protection; they're a statement of identity. We are committed to designing high-quality, stylish eyewear that empowers you to express your unique personality. Our frames are crafted from premium, sustainable materials for lasting comfort and durability.
+                        </p>
+                        <a href="#" class="text-brand-primary font-bold hover:text-brand-accent transition-colors">Learn More &rarr;</a>
+                    </div>
+                    <div class="order-1 md:order-2 rounded-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1610136649371-a0b425b0785c?q=80&w=2787&auto=format&fit=crop" alt="Crafting sunglasses" class="w-full h-auto object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup -->
+        <section class="bg-brand-primary text-white py-16">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-bold mb-2">Join the ShadeX Club</h2>
+                <p class="mb-6 text-gray-300">Get 10% off your first order and stay updated on new arrivals.</p>
+                <form class="max-w-md mx-auto flex">
+                    <input type="email" placeholder="Enter your email" class="w-full rounded-l-lg p-3 text-gray-800 focus:outline-none" required>
+                    <button type="submit" class="bg-brand-accent text-brand-primary font-bold py-3 px-6 rounded-r-lg hover:bg-amber-400 transition-colors">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-secondary">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- About -->
+                <div>
+                    <a href="#" style="border: 2px solid#fbbf24; display: inline-block; border-radius: 8px; padding: 2px;">
+                        <img class="h-12 w-auto mb-4" src="logo.jpg" alt="ShadeX Logo">
+                    </a>
+                    <p class="text-gray-600">Premium sunglasses for every style and occasion.</p>
+                </div>
+                <!-- Links -->
+                <div>
+                    <h3 class="text-md font-semibold mb-4">Shop</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-brand-primary">Men's Collection</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-brand-primary">Women's Collection</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-brand-primary">New Arrivals</a></li>
+                    </ul>
+                </div>
+                <!-- Support -->
+                <div>
+                    <h3 class="text-md font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-brand-primary">FAQ</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-brand-primary">Shipping & Returns</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-brand-primary">Contact Us</a></li>
+                    </ul>
+                </div>
+                <!-- Social -->
+                <div>
+                    <h3 class="text-md font-semibold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-600 hover:text-brand-primary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+                        <a href="#" class="text-gray-600 hover:text-brand-primary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                        <a href="#" class="text-gray-600 hover:text-brand-primary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 1.4 2.8 3.2 3 5.2-1.4 1.2-3 2-5 2.4-1.2 3.4-3.4 5.6-6 6.6-2.2.8-4.8 1-7 .4-1.2-2.2-1.6-4.8-1-7.2 2.2-1.2 4.8-1.6 7.2-1C15 5.6 17.2 4.4 19 3c.8 2.2 1.2 4.8 1 7.2-2.2 1.2-4.8 1.6-7.2 1-1.4-2.2-3.2-4-5.2-5.2C6.4 4.8 5.2 3 4 2s2.1.7 3.4 2c1.4-1.6 3.2-2.8 5.2-3C14.8 2.8 17.2 3.2 19 4Z"/></svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center text-gray-500 mt-8 pt-8 border-t border-gray-300">
+                <p>&copy; 2024 ShadeX. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const closeMobileMenuButton = document.getElementById('close-mobile-menu');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.remove('-translate-x-full');
+        });
+
+        closeMobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.add('-translate-x-full');
+        });
+
+        // Close menu when a link is clicked
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('-translate-x-full');
+            });
+        });
+    </script>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <style>
+        body {
+            background-color: #f0f0f0; /* Change this hex code to your desired background color */
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="font-family: 'Georgia', serif;">ShadeX</h1>
+
+    </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShadeX - Official Website</title>
+    <style>
+        body {
+            background-color: #f0f0f0; /* A light gray background */
+            text-align: center;      /* Centers all text content */
+            font-family: Arial, sans-serif; /* A fallback font for the whole page */
+        }
+    </style>
+</head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShadeX Products</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .product-list {
+            margin-top: 50px;
+        }
+        .product-item {
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+        .tagline {
+            margin-top: 50px;
+            font-size: 1.5em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="product-list">
+        <div class="product-item">
+            <strong>ShadeX1</strong>: ₹99
+        </div>
+        <div class="product-item">
+            <strong>ShadeX2</strong>: ₹149
+        </div>
+        <div class="product-item">
+            <strong>ShadeX3</strong>: ₹299
+        </div>
+        <div class="product-item">
+            <strong>ShadeX4</strong>: ₹399
+        </div>
+    </div>
+    
+    <p class="tagline">
+        <strong>Keep rocking when your sunglasses are talking</strong>
+    </p>
+
+</body>
+</html>
